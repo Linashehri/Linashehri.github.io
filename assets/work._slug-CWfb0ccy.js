@@ -1,0 +1,1 @@
+import{E as e}from"./stage-DsJ2byfZ.js";import{n as t}from"./index-BLHN3gzD.js";import{t as n}from"./CasePage-CRHo969S.js";var r=e();function i(){return(0,r.jsx)(n,{slug:t.useLoaderData().slug})}export{i as component};
